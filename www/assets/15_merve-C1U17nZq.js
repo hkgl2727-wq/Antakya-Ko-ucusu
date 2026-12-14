@@ -1,0 +1,1 @@
+var e=new URL(`15_merve-5wwxEnH-.glb`,import.meta.url).href;export{e as default};

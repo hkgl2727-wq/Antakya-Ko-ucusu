@@ -1,0 +1,1 @@
+var e=new URL(`22_esra-E1S8Qgg3.glb`,import.meta.url).href;export{e as default};

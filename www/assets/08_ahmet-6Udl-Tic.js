@@ -1,0 +1,1 @@
+var e=new URL(`08_ahmet-BkI-LOq7.glb`,import.meta.url).href;export{e as default};

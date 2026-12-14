@@ -1,0 +1,1 @@
+var e=new URL(`13_hatice-BALNNIR4.glb`,import.meta.url).href;export{e as default};

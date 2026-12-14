@@ -1,0 +1,1 @@
+var e=new URL(`02_furkan-Ct6OLruC.glb`,import.meta.url).href;export{e as default};

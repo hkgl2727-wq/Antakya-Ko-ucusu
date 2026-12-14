@@ -1,0 +1,1 @@
+var e=new URL(`14_kadir-BOHo1gtC.glb`,import.meta.url).href;export{e as default};

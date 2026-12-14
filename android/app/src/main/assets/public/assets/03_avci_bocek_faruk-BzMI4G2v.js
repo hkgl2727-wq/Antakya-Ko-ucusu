@@ -1,0 +1,1 @@
+var e=new URL(`03_avci_bocek_faruk-Nt27yTpd.glb`,import.meta.url).href;export{e as default};
